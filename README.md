@@ -1,17 +1,40 @@
-# planner-frontend (VerdantFlow UI)
+# planner-frontend (VerdantFlow React + Vite UI)
 
-Phone-friendly SPA frontend for the VerdantFlow 90-day landscaping workflow app.
+Phone-friendly **React 19 + Vite** frontend for the VerdantFlow 90-day landscaping workflow app.
 
-## Deploy on Vercel
-1. Push this folder to `https://github.com/pranithreddy2828/planner-frontend.git`.
-2. Import the repo in **Vercel**.
-3. Set Environment Variable in Vercel:
-   - `BACKEND_URL` — your deployed Render API URL (e.g. `https://planner-backend.onrender.com`, no trailing slash)
-4. Vercel runs `npm run build` (copies Chart.js into `vendor/` and writes `config.js`) and serves the static app using `vercel.json`.
+## Structure
 
-## Local run
+```text
+frontend/
+├── index.html
+├── vite.config.js
+├── vercel.json
+├── package.json
+└── src/
+    ├── main.jsx
+    ├── App.jsx
+    ├── styles.css
+    ├── lib/api.js
+    ├── components/
+    │   ├── Modal.jsx
+    │   ├── StatusBadge.jsx
+    │   └── Toast.jsx
+    └── pages/
+        ├── CustomersPage.jsx
+        ├── DashboardPage.jsx
+        ├── ProjectDetailPage.jsx
+        ├── ProjectsPage.jsx
+        └── SettingsPage.jsx
+```
+
+## Local dev
 ```bash
 npm install
-npm run build
-npm start              # http://localhost:3000 (proxies /api -> http://127.0.0.1:4000)
+npm run dev      # http://localhost:5173 (proxies /api -> http://127.0.0.1:4000)
 ```
+
+## Deploy on Vercel
+- Framework Preset: **Vite**
+- Build Command: `npm run build`
+- Output Directory: `dist`
+- Env Var (optional — defaults to your live Render URL): `VITE_API_URL=https://planner-backend-7gtn.onrender.com`
