@@ -1,0 +1,7 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": ".",
+  "rewrites": [
+    { "source": "/((?!api/|js/|vendor/|styles\\.css|config\\.js|favicon\\.ico).*)", "destination": "/index.html" }
+  ]
+}

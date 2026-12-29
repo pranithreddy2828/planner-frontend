@@ -1,0 +1,14 @@
+{
+  "name": "planner-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Phone-friendly SPA frontend for VerdantFlow landscaping workflow app",
+  "main": "server.js",
+  "scripts": {
+    "build": "node scripts/build-config.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "chart.js": "^4.4.8"
+  }
+}
